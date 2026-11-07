@@ -191,7 +191,6 @@ Folder screenshots/ (PNG files):
  screenshot_08.png : program_08 after Run
  screenshot_09.png : program_09 after Run
  screenshot_10.png : program_10 after Run
-GitHub project screenshots: <add file names or "see report">
 
 ==================================================================
 9. Work Breakdown

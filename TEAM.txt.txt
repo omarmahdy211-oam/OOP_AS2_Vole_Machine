@@ -1,0 +1,24 @@
+/ File with team details and who did which part of the code
+SECTION:       S1
+
+ZIP_FILE:      CS213_A2_PART2_S1_20240459_20250093_20250420_20250897.zip
+
+ID1:           20240459
+NAME1:         Mohamed Ibrahem
+FILES1:        Memory.h, Memory.cpp
+
+ID2:           20250897
+NAME2:         Eyad Ahmed
+FILES2:        CPU.h, CPU.cpp
+
+ID3:           20250093
+NAME3:         Anas Rafat
+FILES3:        Machine.h, Machine.cpp
+
+ID4:           20250420
+NAME4:         Omar Ahmed
+FILES4:        A2-S01-IDs.cpp
+
+GITHUB:        https://github.com/omarmahdy211-oam/OOP_AS2_Vole_Machine
+VIDEO_DESIGN:  https://drive.google.com/file/d/1iGj1PTrQWc85V-QRuZrzDf2ZFSgBsZ3P/view?usp=drivesdk 
+VIDEO_GUI:     https://drive.google.com/file/d/1sX00OZnOTPbV7uFn-sxCYhPBi5mLS2LZ/view?usp=drivesdk
